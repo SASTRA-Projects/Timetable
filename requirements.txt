@@ -11,7 +11,7 @@ itsdangerous==2.2.0
 Jinja2==3.1.6
 MarkupSafe==3.0.3
 mypy==2.4.1
-mypy_extensions==1.1.0
+mypy_extensions==1.2.0
 packaging==26.3
 pathspec==1.1.1
 pycparser==3.12
